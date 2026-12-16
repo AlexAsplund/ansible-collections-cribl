@@ -7,17 +7,11 @@
 
 ## 📦 Latest Release
 
-**Current Version**: `v4.21.0` | **Released**:  | [Download](https://github.com/AlexAsplund/ansible-collections-cribl/releases/tag/v4.21.0)
+**Current Version**: `v4.21.2` | **Released**:  | [Download](https://github.com/AlexAsplund/ansible-collections-cribl/releases/tag/v4.21.2)
 
-Generated from [Cribl API Spec 4.21.0](https://cdn.cribl.io/dl/4.21.0/cribl-apidocs-4.21.0-5bbb9984.yml)
-
----
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Generated from [Cribl API Spec 4.21.2](https://cdn.cribl.io/dl/4.21.2/cribl-apidocs-4.21.2-7c859a49.yml)
 
 ---
-
 ## Roadmap
 
 - [X] 513 imperative modules (all Cribl API endpoints)
